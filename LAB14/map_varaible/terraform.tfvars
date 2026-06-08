@@ -1,0 +1,6 @@
+rg_name7      = "rg7"
+rg_name8      = "rg8"
+rg_name9      = "rg9"
+storage_name1 = "ranveerstorage1"
+storage_name2 = "ranveerstorage12"
+storage_name3 = "ranveerstorage123"
